@@ -1,0 +1,11 @@
+{
+ "rows_before": 28,
+ "columns": 12,
+ "missing_before": {
+  "Image link": 28
+ },
+ "rows_after": 28,
+ "empty_columns": [
+  "Image link"
+ ]
+}
